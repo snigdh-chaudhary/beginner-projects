@@ -1,4 +1,4 @@
-# Beginner Projects 🚀
+# Beginner Projects
 
 A collection of my beginner projects, built while learning software development.
 
@@ -18,6 +18,5 @@ Then open the project's folder and follow its README, if it has one. For website
 
 ## Author
 
-**Snigdh Mohit Chaudhary**
-Aspiring software developer
+**Snigdh Mohit Chaudhary**  
 [GitHub](https://github.com/snigdh-chaudhary)
